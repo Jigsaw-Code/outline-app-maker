@@ -26,6 +26,8 @@ mkdir -p "$OUTPUT/mobileproxy"
 
 go build -o "$OUTPUT/mobileproxy" golang.org/x/mobile/cmd/gomobile golang.org/x/mobile/cmd/gobind
 
+# To build mobileproxy with psiphon support, the `gomobile bind` commands below need to include the -tags=psiphon flag.
+
 if [[ "$PLATFORM" = "ios" ]]; then
   echo "Building for iOS..."
   PATH="$OUTPUT/mobileproxy/:$PATH" gomobile bind -ldflags='-s -w' -target=ios -iosversion=11.0 -o "$OUTPUT/mobileproxy/mobileproxy.xcframework" github.com/Jigsaw-Code/outline-sdk/x/mobileproxy
