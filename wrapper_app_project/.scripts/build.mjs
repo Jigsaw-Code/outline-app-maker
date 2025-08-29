@@ -84,7 +84,7 @@ if ('android' === config.platform) {
   console.log(chalk.gray(`  cd ${APP_TARGET_DIR.replaceAll(/\s+/g, '\\ ')}`))
   console.log(chalk.gray('  npm run open:android'))
 } else if ('ios' === config.platform) {
-  console.log(chalk.white('To open your project in Xcode:)'))
+  console.log(chalk.white('To open your project in Xcode:'))
   console.log(chalk.gray(`  cd ${APP_TARGET_DIR.replaceAll(/\s+/g, '\\ ')}`))
   console.log(chalk.gray('  npm run open:ios'))
 }
