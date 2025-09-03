@@ -22,10 +22,7 @@ buildscript {
     repositories {
         google()
         mavenCentral()
-        maven {
-            url 'https://jitpack.io'
-            // TODO - to test: credentials daniellacosse <token>
-        }
+        maven { url 'https://jitpack.io' }
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:8.2.1'
