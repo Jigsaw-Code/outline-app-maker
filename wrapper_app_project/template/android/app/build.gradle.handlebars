@@ -72,6 +72,7 @@ try {
 }
 
 tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+    // TODO: Update as the JVM target changes.
     kotlinOptions {
         jvmTarget = "17"
     }
