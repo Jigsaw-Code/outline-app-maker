@@ -56,7 +56,7 @@ dependencies {
     androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
     androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
     implementation project(':capacitor-cordova-android-plugins')
-    implementation files('../../mobileproxy/mobileproxy.aar')
+    implementation 'com.github.Jigsaw-Code:outline-sdk-mobileproxy:0.0.7'
 }
 
 apply from: 'capacitor.build.gradle'
@@ -69,4 +69,11 @@ try {
     }
 } catch(Exception e) {
     logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
+}
+
+tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+    // TODO: Update as the JVM target changes.
+    kotlinOptions {
+        jvmTarget = "17"
+    }
 }
