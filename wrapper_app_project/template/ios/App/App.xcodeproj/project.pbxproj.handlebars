@@ -1,4 +1,17 @@
 // !$*UTF8*$!
+// Copyright 2025 The Outline Authors
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     https://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
 {
 	archiveVersion = 1;
 	classes = {
@@ -14,9 +27,9 @@
 		504EC30F1FED79650016851F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30E1FED79650016851F /* Assets.xcassets */; };
 		504EC3121FED79650016851F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC3101FED79650016851F /* LaunchScreen.storyboard */; };
 		50B271D11FEDC1A000F3C39B /* public in Resources */ = {isa = PBXBuildFile; fileRef = 50B271D01FEDC1A000F3C39B /* public */; };
+		654881712E687D8B00534B61 /* Mobileproxy in Frameworks */ = {isa = PBXBuildFile; productRef = 654881702E687D8B00534B61 /* Mobileproxy */; };
 		6586F0B32D7B90DB00C351BD /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6586F0B22D7B90DB00C351BD /* Config.swift */; };
 		65E7FC372CB71E37004207E3 /* OutlineBridgeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65E7FC362CB71E37004207E3 /* OutlineBridgeViewController.swift */; };
-		65E7FC3B2CB86B11004207E3 /* mobileproxy.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65E7FC3A2CB86B11004207E3 /* mobileproxy.xcframework */; };
 		A084ECDBA7D38E1E42DFC39D /* Pods_App.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AF277DCFFFF123FFC6DF26C7 /* Pods_App.framework */; };
 		D55AD67D2DE1282F00DFB97D /* StrategyCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = D55AD67C2DE1282F00DFB97D /* StrategyCache.swift */; };
 /* End PBXBuildFile section */
@@ -33,7 +46,6 @@
 		50B271D01FEDC1A000F3C39B /* public */ = {isa = PBXFileReference; lastKnownFileType = folder; path = public; sourceTree = "<group>"; };
 		6586F0B22D7B90DB00C351BD /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
 		65E7FC362CB71E37004207E3 /* OutlineBridgeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineBridgeViewController.swift; sourceTree = "<group>"; };
-		65E7FC3A2CB86B11004207E3 /* mobileproxy.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = mobileproxy.xcframework; path = ../../mobileproxy/mobileproxy.xcframework; sourceTree = "<group>"; };
 		AF277DCFFFF123FFC6DF26C7 /* Pods_App.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		AF51FD2D460BCFE21FA515B2 /* Pods-App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-App.release.xcconfig"; path = "Pods/Target Support Files/Pods-App/Pods-App.release.xcconfig"; sourceTree = "<group>"; };
 		D55AD67C2DE1282F00DFB97D /* StrategyCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrategyCache.swift; sourceTree = "<group>"; };
@@ -45,8 +57,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				65E7FC3B2CB86B11004207E3 /* mobileproxy.xcframework in Frameworks */,
 				A084ECDBA7D38E1E42DFC39D /* Pods_App.framework in Frameworks */,
+				654881712E687D8B00534B61 /* Mobileproxy in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -56,7 +68,6 @@
 		27E2DDA53C4D2A4D1A88CE4A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				65E7FC3A2CB86B11004207E3 /* mobileproxy.xcframework */,
 				AF277DCFFFF123FFC6DF26C7 /* Pods_App.framework */,
 			);
 			name = Frameworks;
@@ -155,6 +166,7 @@
 			);
 			mainGroup = 504EC2FB1FED79650016851F;
 			packageReferences = (
+				65202BC12E5F54D100679186 /* XCRemoteSwiftPackageReference "outline-sdk-mobileproxy" */,
 			);
 			productRefGroup = 504EC3051FED79650016851F /* Products */;
 			projectDirPath = "";
@@ -428,6 +440,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		65202BC12E5F54D100679186 /* XCRemoteSwiftPackageReference "outline-sdk-mobileproxy" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Jigsaw-Code/outline-sdk-mobileproxy";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.0.7;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		654881702E687D8B00534B61 /* Mobileproxy */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 65202BC12E5F54D100679186 /* XCRemoteSwiftPackageReference "outline-sdk-mobileproxy" */;
+			productName = Mobileproxy;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 504EC2FC1FED79650016851F /* Project object */;
 }
